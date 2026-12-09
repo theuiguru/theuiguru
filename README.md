@@ -2,6 +2,17 @@
 
 <a href="https://ct.surge.sh">My webpage</a> ![Profile Views](https://komarev.com/ghpvc/?username=theuiguru&color=yellow)
 
+<p>
+  <a href="https://theuiguru.blogspot.com" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/blogger.svg" title="Blogger" width="24"></a>&nbsp;
+  <a href="https://bsky.app/profile/cthomas.bsky.social" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.8.0/icons/bluesky.svg" title="Bluesky" width="24"></a>&nbsp;
+  <a href="https://codepen.io/cthomas" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/codepen.svg" title="CodePen" width="24"></a>&nbsp;
+  <a href="https://instagr.am/cthomas1211" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" title="Instagram" width="24"></a>&nbsp;
+  <a href="https://linkedin.com/in/christhomas101" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" title="LinkedIn" width="24"></a>&nbsp;
+  <a href="https://medium.com/cthomas1211" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/medium.svg" title="Medium" width="24"></a>&nbsp;
+  <a href="https://twitter.com/cthomas1211" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.8.0/icons/x.svg" title="Twitter (X)" width="24"></a>&nbsp;
+  <a href="https://youtube.com/ndnweb24" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" title="YouTube" width="24"></a>
+</p>
+
 #### ***Every protagonist of every story, show, or movie is the story of my life.***
 <div><img src="https://i.imgur.com/HTBxpUz.png" alt="Michael Scott" title="Michael Scott" width="350" />
 <img src="https://media2.giphy.com/media/l0amJzVHIAfl7jMDos/giphy.gif" alt="Michael Scott" title="Michael Scott" width="230" />
@@ -27,33 +38,28 @@
 - 🕹️ Games 🃏
 
 ## Skills
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/html5.svg" title="HTML5" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/css3.svg" title="CSS3" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/javascript.svg" title="JavaScript/Node" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/jquery.svg" title="jQuery" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/react.svg" title="React" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@5.19.0/icons/vuedotjs.svg" title="Vue" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/java.svg" title="Java" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/csharp.svg" title="C#" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/mysql.svg" title="MySQL" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/php.svg" title="PHP" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/python.svg" title="Python" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/ruby.svg" titles="Ruby" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/r.svg" title="R" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/postman.svg" title="Postman" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/jirasoftware.svg" title="Jira" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/netlify.svg" title="Netlify" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/googlecloud.svg" title="GCP" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/amazonaws.svg" title="AWS" width="25" align="left">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/microsoftexcel.svg" title="Microsoft Excel" width="25" align="left">
-<br/><br/>
 
-## Follow Me
-<a href="https://theuiguru.blogspot.com" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/blogger.svg" title="Blogger" width="28"></a> 
-<a href="https://bsky.app/profile/cthomas.bsky.social" target="_blank"><img src="https://simpleicons.org/icons/bluesky.svg" title="Bluesky" width="28"></a> 
-<a href="https://codepen.io/cthomas" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/codepen.svg" title="CodePen" width="28"></a> 
-<a href="https://instagr.am/cthomas1211" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" title="Instagram" width="28"></a> 
-<a href="https://linkedin.com/in/christhomas101" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" title="LinkedIn" width="28"></a> 
-<a href="https://medium.com/cthomas1211" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/medium.svg" title="Medium" width="28"></a> 
-<a href="https://twitter.com/cthomas1211" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.8.0/icons/x.svg" title="Twitter (X)" width="28"></a> 
-<a href="https://youtube.com/ndnweb24" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" title="YouTube" width="28"></a>
+**Frontend**  
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript%2FNode-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat&logo=jquery&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
+
+**Backend & Databases**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat&logo=ruby&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
+**Data, Cloud & Tools**  
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jirasoftware&logoColor=white)
