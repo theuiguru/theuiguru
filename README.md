@@ -27,15 +27,7 @@
 <img src="https://media0.giphy.com/media/3o85xEFRBYvAnamJnG/giphy.gif" alt="Breakdance" title="Breakdance" width="300"></div>
 
 ## Interests
-- 💻 Technology
-- ⛳ Golf
-- 🏓 Pickleball
-- 🧘🏽‍♂️ Philosophy
-- ⛪️ Faith
-- 🏋️‍♂️ Fitness
-- 🕺 Dance
-- 📺 Entertainment
-- 🕹️ Games 🃏
+**Tech & Data:** 💻 Technology · **Movement:** ⛳ Golf · 🏓 Pickleball · 🏋️‍♂️ Fitness · 🕺 Dance · **Mind & Culture:** 🧘🏽‍♂️ Philosophy · ⛪️ Faith · 📺 Entertainment · 🕹️ Games 🃏
 
 ## Skills
 
